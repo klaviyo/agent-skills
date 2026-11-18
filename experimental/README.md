@@ -23,6 +23,10 @@ The [root README](../README.md) covers the supported skills.
 
 - **klaviyo-product-data-model** — Model a B2B product (accounts, seats and usage events) as Klaviyo custom objects, segments and draft flows, then create it through the Klaviyo MCP.
 - **klaviyo-product-friction-analytics** — Send product friction events to Klaviyo and chart them in Grafana.
+- **klaviyo-account-overview**: Tour a newly connected Klaviyo account through the Klaviyo MCP: what is set up, recent performance, three opportunities and one next step. Read-only.
+- **klaviyo-weekly-brief**: Compare last week with the week before for campaigns and flows, name the biggest movers and recommend one action. Read-only.
+- **klaviyo-insight-to-draft**: Turn a finding from a report into one draft segment, campaign or flow message edit, after the user approves it. Never sends.
+- **klaviyo-brand-voice**: Capture a brand's voice as a reusable guide and apply it to campaign, flow, SMS and form copy. Never sends.
 
 ## Feedback
 
