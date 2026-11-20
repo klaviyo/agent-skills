@@ -5,11 +5,13 @@ description: >
   into one approved draft change in Klaviyo: a segment plus draft campaign, revised campaign copy, or
   an edited flow message. Use when the user says "fix it", "set that up", "act on that", or "target
   the people who did X" right after a performance report or account overview surfaced a problem. Not
-  for building a segment or campaign from scratch with no finding behind it. Never sends. Requires the
+  for building a segment or campaign from scratch with no finding behind it. Never sends a campaign; its only send is a test email to an address the user confirms. Requires the
   Klaviyo MCP server.
 ---
 
 # Turn an insight into a draft
+
+Turns one finding from a report into one draft change in Klaviyo, after the user approves it: a segment and draft campaign, revised campaign copy, or an edited flow message.
 
 If the Klaviyo MCP server's tools are not available in this session, say so and stop. Do not guess at results.
 
@@ -46,7 +48,7 @@ If no finding is in the conversation yet, get one first with a performance repor
 
 Work in this order. One approval covers one row of the proposal table, with every tool call that row needs.
 
-1. Restate the finding in one sentence, with the metric value behind it (for example "216 checkouts started in the last 60 days, 0 recovery emails sent"). If several findings are open, recommend one and ask which to act on.
+1. Restate the finding in one sentence, with the metric value behind it (for example "123 checkouts started in the last 60 days, 0 recovery emails sent"). If several findings are open, recommend one and ask which to act on.
 2. Check whether the real fix is a change this skill makes, a change the server can make another way, or something only Klaviyo's UI can do:
    - **Flow trigger, trigger filters, or profile filters.** `update_flow` changes only a flow's status. Call `report_unsupported_task` (`blocker_type: "tool_too_narrow"`, `area: "flows"`, `action: "update"`), then offer the supported route: read the flow with `get_flow` (`additional_fields_flow: ["definition"]`), and build a copy with `create_flow` that keeps the actions and uses the new trigger. The copy is created in draft. Tell the user to review it in Klaviyo, set it live, and set the old flow to manual or draft themselves. Do not change the old flow.
    - **Form changes.** `create_or_update_form` can edit a form, but that is outside this skill. Say so and stop.
@@ -77,7 +79,7 @@ Work in this order. One approval covers one row of the proposal table, with ever
 
 ## Boundaries
 
-- This skill ends at a draft. It does not send, schedule or set a flow live. If the user explicitly asks to send or schedule, follow that instruction outside this skill: first confirm audience, sender and send time in one message, and wait for a clear yes.
+- This skill ends at a draft. It does not send a campaign, schedule one or set a flow live. Its only send is the test email in step 9, to an address the user confirms. If the user explicitly asks to send or schedule, follow that instruction outside this skill: first confirm audience, sender and send time in one message, and wait for a clear yes.
 - This skill never edits a live flow action. The revised copy is always delivered as a standalone template (step 6).
 - If no one can reply in this session (for example an API call, a non-interactive run, or a scheduled task), stop after presenting the proposal and write nothing. An approval cannot be assumed.
 - One finding per run. Several changes are done one at a time, each with its own approval.
