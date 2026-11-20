@@ -10,6 +10,8 @@ description: >
 
 # Brand voice
 
+Captures how a brand writes as a reusable voice guide, then applies it to campaign, flow, SMS and form copy.
+
 If the Klaviyo MCP server's tools are not available in this session, say so and stop. Do not guess at results.
 
 ## When to use
