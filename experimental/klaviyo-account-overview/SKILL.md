@@ -10,6 +10,8 @@ description: >
 
 # Klaviyo account overview
 
+A read-only first look at a newly connected Klaviyo account: what is set up, how it has performed recently, three opportunities and one next step.
+
 If the Klaviyo MCP server's tools are not available in this session, say so and stop. Do not guess at results.
 
 ## When to use
@@ -58,7 +60,7 @@ Every call in this skill is a read. Do not ask the user for IDs, dates or settin
    - a default sender on a free mailbox domain (gmail.com, yahoo.com, outlook.com and similar). Those domains' DMARC policies can send such mail to spam or block it, so recommend a branded sending domain.
 
    If something had fewer than about 100 recipients in its window, do not rank it on rates. Say the volume is too low to judge.
-1. End with one yes-or-no next step that builds on opportunity 1, for example "Want me to draft a recovery email for those 216 checkouts?" If the user says yes and the klaviyo-insight-to-draft skill is available in this session, continue with it. If not, describe the change in plain steps the user can make in Klaviyo, and stop.
+1. End with one yes-or-no next step that builds on opportunity 1, for example "Want me to draft a recovery email for those 123 checkouts?" If the user says yes and the klaviyo-insight-to-draft skill is available in this session, continue with it. If not, describe the change in plain steps the user can make in Klaviyo, and stop.
 
 ## Output
 
