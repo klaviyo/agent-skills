@@ -9,7 +9,7 @@ format.
 Install any skill by name:
 
 ```sh
-npx skills add klaviyo-labs/skills --skill <name>
+npx skills add klaviyo/agent-skills --skill <name>
 ```
 
 ## Available Skills
