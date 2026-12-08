@@ -14,7 +14,7 @@ Klaviyo's developer site doesn't offer these skills, so installing from the site
 Name the one you want:
 
 ```sh
-npx skills add klaviyo-labs/skills --skill <name>
+npx skills add klaviyo/agent-skills --skill <name>
 ```
 
 The [root README](../README.md) covers the supported skills.
